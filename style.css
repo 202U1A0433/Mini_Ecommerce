@@ -1,0 +1,19 @@
+body {
+  text-align: center;
+  font-family: monospace;
+}
+
+.product {
+  border: 3px solid red;
+  background-color: aliceblue;
+  width: 200px;
+  margin: 20px;
+  padding: 10px;
+}
+
+body {
+  text-align: center;
+  font-family: Arial;
+    
+}
+
